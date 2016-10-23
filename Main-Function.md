@@ -90,3 +90,5 @@ We use the SMS service on the phone to send an alert message to help the user to
 > smsManager.sendTextMessage(phone, null, text_Message, null, null);
 >
 
+* **Helpful information**
+
