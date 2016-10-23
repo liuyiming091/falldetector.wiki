@@ -1,5 +1,6 @@
    # **Fall Detection Algorithm**
-   //fall detection algorithm
+
+    //fall detection algorithm
 	private void Fall(double[] window2) {
 		sumText.setText("Working");
         int tmax = 1;
