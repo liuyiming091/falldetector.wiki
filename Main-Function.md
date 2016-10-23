@@ -81,6 +81,7 @@ We use the Google play service API to get the user’s location, it will call th
 
 We use the SMS service on the phone to send an alert message to help the user to get help, the message would include the name of the user and his/her location.
 
+ //Send Message
  public View.OnClickListener listener2=new View.OnClickListener() {
         @Override
         public void onClick(View v) {
