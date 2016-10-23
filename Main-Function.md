@@ -81,11 +81,12 @@ We use the Google play service API to get the user’s location, it will call th
 
 We use the SMS service on the phone to send an alert message to help the user to get help, the message would include the name of the user and his/her location.
 
+>
 >Toast.makeText(AlertActivity.this,"Alert Sended!",Toast.LENGTH_SHORT).show();
 >String text_Message ="https://maps.google.com/?t=m&q="+currentLatitude+','+currentLongitude+"+>>(Shared+location)&ll="+currentLatitude+','+currentLongitude+"&z=17";
 >String text_Message2="An emergency might occur to your friend, "+name+", here is the location for >him/her right now, please help him/her as soon as possible!";
 >SmsManager smsManager = SmsManager.getDefault();
 >smsManager.sendTextMessage(phone, null, text_Message2, null, null);
 > smsManager.sendTextMessage(phone, null, text_Message, null, null);
-
+>
 
