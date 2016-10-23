@@ -1,4 +1,4 @@
-   # **Fall Detection Algorithm**
+   # *Fall Detection Algorithm**
 
     //fall detection algorithm
 	private void Fall(double[] window2) {
@@ -34,4 +34,4 @@
 		}
 	}
 
-!(https://github.com/liuyiming091/falldetector/blob/master/image.png)
+!https://github.com/liuyiming091/falldetector/blob/master/image.png
