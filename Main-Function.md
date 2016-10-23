@@ -86,6 +86,9 @@ We use the SMS service on the phone to send an alert message to help the user to
     SmsManager smsManager = SmsManager.getDefault();
     smsManager.sendTextMessage(phone, null, text_Message2, null, null);
     smsManager.sendTextMessage(phone, null, text_Message, null, null);
+    Toast.makeText(AlertActivity.this,"Alert Sended!",Toast.LENGTH_SHORT).show();
 
 * **Helpful information**
+
+It is very important for elder people to get correct weather information in time, some fall-related injury due to bad weather could be avoided. This application could acquire weather information automatically in the main activity and also tips about how to prevent a fall and knowledge about first aid.
 
