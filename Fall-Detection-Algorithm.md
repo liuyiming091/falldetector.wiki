@@ -34,4 +34,4 @@
 		}
 	}
 
-[My Unicorn]([My Unicorn](https://github.com/unicorn.png))
+![My Unicorn]([My Unicorn](https://github.com/unicorn.png))
