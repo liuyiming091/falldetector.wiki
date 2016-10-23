@@ -34,4 +34,4 @@
 		}
 	}
 
-!https://github.com/liuyiming091/falldetector/blob/master/image.png
+![Algorithm](https://github.com/liuyiming091/falldetector/blob/master/image.png)
