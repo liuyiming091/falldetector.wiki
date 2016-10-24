@@ -1,6 +1,6 @@
 # **Fall Detector Documentation**
 ## **Background**
-Nowadays, Fall-related injury of older people is becoming a serious social problem. In 2011–2012, more than 96,000 people aged 65 and over were injured for a fall-related, three and a half times as many cases as 45–64 year old.[1] This problem is happening all over the world, individuals with high ages would get injuries and other related health issues by a fall. The phenomenon not only threatens the health of the old, but also puts so much pressure on emergency room visits. In Australia, fall-related hospitalization is particularly common among elder citizens.
+Nowadays, Fall-related injury of older people is becoming a serious social problem. In 2011–2012, more than 96,000 people aged 65 and over were injured for a fall-related, three and a half times as many cases as 45–64 year old.This problem is happening all over the world, individuals with high ages would get injuries and other related health issues by a fall. The phenomenon not only threatens the health of the old, but also puts so much pressure on emergency room visits. In Australia, fall-related hospitalization is particularly common among elder citizens.
 
 ## **Introduction**
 It is a common phenomenon that elder men and women may fall and lose conscious, if there were no pedestrian, they could not ask for help and lead themselves to more dangerous situations. To help reduce the fall-related injured of this problem, we are investigating how to help older people get rescue on time and avoid deeper damage.
